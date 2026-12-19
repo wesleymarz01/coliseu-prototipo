@@ -22,6 +22,7 @@ a{color:inherit}img{display:block;max-width:100%}
 .logo{font-weight:900;letter-spacing:4px;font-size:22px;text-decoration:none}
 .logo .o{color:var(--red)}
 .logo small{display:block;font-size:11px;letter-spacing:3px;color:var(--copper);font-weight:700}
+.searchrow{margin-top:22px}
 .search{flex:1;display:flex;align-items:center;gap:8px;background:#1c1410;border:1px solid var(--line);border-radius:999px;padding:9px 15px;color:var(--muted)}
 .search input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--cream);font:inherit}
 .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:999px;background:var(--btn);color:#fff;border:1px solid #c7632f;white-space:nowrap}
@@ -61,7 +62,7 @@ h2 .o{color:var(--copper)}
 .exp .card{flex-direction:column}
 .casas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
 .casa{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--panel)}
-.casa img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.casa img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center 40%}
 .casa .in{padding:16px}
 .mapa{margin:0 0 12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;aspect-ratio:16/9;max-height:190px;width:100%;background:var(--panel2)}
 .mapa iframe{width:100%;height:100%;border:0;display:block}
@@ -78,7 +79,7 @@ h2 .o{color:var(--copper)}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .search input::placeholder{color:var(--muted);opacity:1}
 .empty{display:none;text-align:center;color:var(--muted);padding:36px 0}
-@media(max-width:640px){.nav{flex-wrap:wrap}.search{order:3;flex-basis:100%}.hero{min-height:72vh}.grid{grid-template-columns:1fr}}
+@media(max-width:640px){.nav{gap:10px}.logo{flex:1;font-size:20px}.nav .btn{padding:10px 16px}.hero{display:block;min-height:0;margin:0 -16px}.hero img.bg{position:static;height:auto;aspect-ratio:16/10;object-position:30% center}.hero::after{display:none}.hero-in{padding:20px 16px 8px}.hero h1{letter-spacing:4px}.grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -87,7 +88,6 @@ h2 .o{color:var(--copper)}
 <header class="top">
   <div class="nav">
     <a class="logo" href="#inicio">C<span class="o">O</span>LISEU<small>GASTROBAR · CALDAS NOVAS</small></a>
-    <label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" aria-label="Buscar no cardápio" placeholder="Buscar picanha, sushi, chopp..."></label>
     <a class="btn" href="https://wa.me/5564992801304?text=Ol%C3%A1!%20Quero%20reservar%20uma%20mesa%20no%20Coliseu%20Gastrobar." target="_blank" rel="noopener">Reservar</a>
   </div>
   <nav class="tabs" id="tabs" aria-label="Seções do cardápio"></nav>
@@ -113,6 +113,7 @@ h2 .o{color:var(--copper)}
     </div>
   </div>
 
+  <div class="searchrow"><label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" aria-label="Buscar no cardápio" placeholder="Buscar picanha, sushi, chopp..."></label></div>
   <div id="menu"></div>
   <p class="empty" id="noRes" role="status" aria-live="polite">Nenhum item encontrado. Tente outra palavra.</p>
 
